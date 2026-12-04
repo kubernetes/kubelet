@@ -10,9 +10,9 @@ require (
 	github.com/stretchr/testify v1.12.1
 	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
-	k8s.io/api v0.0.0-20261121003734-ebb493a65591
-	k8s.io/apimachinery v0.0.0-20261113044458-398326f9ce6a
-	k8s.io/component-base v0.0.0-20261113210150-fd8dd3143f25
+	k8s.io/api v0.39.0-alpha.0
+	k8s.io/apimachinery v0.39.0-alpha.0
+	k8s.io/component-base v0.39.0-alpha.0
 )
 
 require (
@@ -39,5 +39,3 @@ require (
 	sigs.k8s.io/structured-merge-diff/v7 v7.0.1 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
-
-replace k8s.io/client-go => k8s.io/client-go v0.0.0-20261121004326-96596e7a999d

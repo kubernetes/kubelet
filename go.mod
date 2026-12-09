@@ -10,9 +10,9 @@ require (
 	github.com/stretchr/testify v1.11.1
 	google.golang.org/grpc v1.82.1
 	google.golang.org/protobuf v1.36.12-0.20260120151049-f2248ac996af
-	k8s.io/api v0.0.0-20261204175404-9b78ed0962cb
-	k8s.io/apimachinery v0.0.0-20261204174032-5614d8ea46d8
-	k8s.io/component-base v0.0.0-20261204184732-7f611924bbcd
+	k8s.io/api v0.37.4
+	k8s.io/apimachinery v0.37.4
+	k8s.io/component-base v0.37.4
 )
 
 require (
